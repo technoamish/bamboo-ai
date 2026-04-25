@@ -1,0 +1,29 @@
+# .gitignore
+
+# secrets
+.env
+.env.local
+
+# editor / OS junk
+*.swp
+*.swo
+*~
+.DS_Store
+.idea/
+.vscode/
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+.python-version
+
+# virtual envs
+.venv/
+venv/
+
+# pytest
+.pytest_cache/
+
+# smoke tests
+test_*.py
